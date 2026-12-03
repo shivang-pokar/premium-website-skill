@@ -41,3 +41,7 @@ You can paste a 21st.dev component under the brief, and the skill will rebuild i
 - `references/assets.md`: free photos and processing.
 - `references/self-test.md`: checklist and Playwright script.
 - `references/handoff.md`: the owner's README template.
+
+## License
+
+MIT. See `LICENSE`. The helper skills `ui-ux-pro-max` and `frontend-design` are separate projects with their own licenses.
